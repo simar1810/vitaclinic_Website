@@ -6,9 +6,9 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.wellnessz.buo",
+      "package_name": "com.wellnessz.vita",
       "sha256_cert_fingerprints": [
-        "42:16:8C:A0:4B:90:DC:00:59:5C:AA:7D:89:AA:0F:0A:6A:8F:02:09:5D:5A:01:33:D6:F1:1E:43:AD:8D:6D:BF"
+        "E5:61:90:6E:FF:3E:D1:A3:6C:4F:A9:BF:77:8A:27:BB:55:FB:8F:C3:7F:F9:0B:E2:5E:1F:BB:56:B0:92:C0:B5"
       ]
     }
   }
