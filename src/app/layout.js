@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "BloomSync",
-  description: "BloomSync",
+  title: "Vita Clinic",
+  description: "Vita Clinic",
 };
 
 export default function RootLayout({ children }) {
